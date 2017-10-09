@@ -19,8 +19,8 @@ Es la unidad básica que encapsula toda la información de un objeto (un objeto 
 ![atributos](https://image.slidesharecdn.com/clases-090630163923-phpapp01/95/clases-7-728.jpg?cb=1246380004)
 <br>
 ## AGREGACIÓN:
-### Por Valor: 
-### Por Referencia:
+### **Por Valor:** Es un tipo de relación estática. 
+### **Por Referencia:** Es un tipo de relación dinamica.
 ![agregacion](http://slideplayer.es/5394047/17/images/18/Relaciones+entre+Clases%3A+Agregaci%C3%B3n+y+Composici%C3%B3n.jpg)
 **CONCLUSIONES:**<br>
 * 
