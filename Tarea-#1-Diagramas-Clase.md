@@ -24,9 +24,10 @@ Es la unidad básica que encapsula toda la información de un objeto (un objeto 
 ![agregacion](http://slideplayer.es/5394047/17/images/18/Relaciones+entre+Clases%3A+Agregaci%C3%B3n+y+Composici%C3%B3n.jpg)
 **CONCLUSIONES:**<br>
 * 
-* hjashb
+* 
 **RECOMENDACIONES:**<br>
 * Saber identificar los elementos de cada clase para facilitar la resolución de los diagramas.
 * 
 **BIBLIOGRAFIA:**<br>
 * https://es.slideshare.net/nedowwhaw/diagrama-de-clases-16208245
+* https://es.slideshare.net/guillermods/uml-casos-de-uso-y-diagramas-de-clase
