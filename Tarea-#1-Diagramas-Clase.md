@@ -17,3 +17,8 @@ Es la unidad básica que encapsula toda la información de un objeto (un objeto 
 3. **INFERIOR:** Contiene los métodos u operaciones <br>
 ## TIPOS DE ATRIBUTOS:
 ![atributos](https://image.slidesharecdn.com/clases-090630163923-phpapp01/95/clases-7-728.jpg?cb=1246380004)
+<br>
+**CONCLUSIONES**<br>
+**RECOMENDACIONES**<br>
+**REFERENCIAS:**
+* https://es.slideshare.net/nedowwhaw/diagrama-de-clases-16208245
