@@ -19,8 +19,8 @@ Es la unidad básica que encapsula toda la información de un objeto (un objeto 
 ![atributos](https://image.slidesharecdn.com/clases-090630163923-phpapp01/95/clases-7-728.jpg?cb=1246380004)
 <br>
 **CONCLUSIONES:**<br>
-*
-*
+* hakh
+* hjashb
 **RECOMENDACIONES:**<br>
 * 
 * 
