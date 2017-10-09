@@ -1,5 +1,5 @@
-**FECHA: 11/10/2017**
-**TEMA: DIAGRAMAS DE CLASE EN DIA**
+**FECHA: 11/10/2017**<br>
+**TEMA: DIAGRAMAS DE CLASE EN DIA**<br>
 **DESARROLLO:**
 ## Conceptos Básicos:
 ### * Dia es una aplicación informática de propósito general para la creación de diagramas, desarrollada como parte del proyecto GNOME creada originalmente por Alexander Larsson. Para utilizarlo no se requiere ni un ordenador potente ni grandes conocimientos técnicos.
