@@ -7,11 +7,13 @@
 ### 3. En principio Dia fue diseñado para sistemas operativos Linux. Sin embargo, en la actualidad el programa también ofrece una versión para Windows que podemos descargar de Internet.<br>
 ## Conceptos sobre Diagramas de Clase:
 ### Los diagramas de clases son diagramas de estructura estática que muestran las clases del sistema y sus interrelaciones (incluyendo herencia, agregación, asociación, etc..)
-## DIAGRAMAS DE CLASE
-# CLASE:
+# DIAGRAMAS DE CLASE
+## CLASE:
 Es la unidad básica que encapsula toda la información de un objeto (un objeto es una instancia de una clase). 
 **En UML, una clase es representada por un rectángulo que posee 3 divisores**  
 ![diseño](http://4.bp.blogspot.com/_j7BLnQQZoo0/Sh79QlURugI/AAAAAAAAAGI/jpF047s64rE/s400/Dibujo+1.bmp)
 1. **SUPERIOR:** Contiene el nombre de la Clase
 2. **INTERMEDIO:** Contiene los atributos (o variables de instancia) que caracterizan a la clase (pueden ser: Private, protected o public)
-3. **INFERIOR:** Contiene los métodos u operaciones
+3. **INFERIOR:** Contiene los métodos u operaciones <br>
+## TIPOS DE ATRIBUTOS:
+![atributos](https://image.slidesharecdn.com/clases-090630163923-phpapp01/95/clases-7-728.jpg?cb=1246380004)
