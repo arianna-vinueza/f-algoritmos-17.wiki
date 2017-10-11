@@ -26,14 +26,14 @@ Indica que una subclase hereda los métodos y atributos especificados por una Su
 ### Por Referencia.- Es un tipo de relación dinamica.
 ![agregacion](http://slideplayer.es/5394047/17/images/18/Relaciones+entre+Clases%3A+Agregaci%C3%B3n+y+Composici%C3%B3n.jpg)
 <hr>
-# CONCLUSIONES:
+# CONCLUSIONES: <br>
 * Diagrama de clases es un programa de software el cual ha estado en diferentes oportunidades para hacer mejor el entendimiento de otro analista de sistemas y así saber las necesidades del cliente.
 * El programa es muy reducido para los clientes u algunos analistas de software.
 * Es una de las fuentes de generación de cualquier código.
 * El diagrama de clase representa clases. sus partes y la forma en la que las clases de los objetos están relacionadas con otras.<br>
-# RECOMENDACIONES:
+# RECOMENDACIONES: <br>
 * Saber identificar los elementos de cada clase para facilitar la resolución de los diagramas. <br>
-# BIBLIOGRAFIA:
+# BIBLIOGRAFIA: <br>
 * https://www.lucidchart.com/pages/es/diagrama-de-clase
 * https://es.slideshare.net/nedowwhaw/diagrama-de-clases-16208245
 * https://www.slideshare.net/ktyk/uml-casos-de-uso
