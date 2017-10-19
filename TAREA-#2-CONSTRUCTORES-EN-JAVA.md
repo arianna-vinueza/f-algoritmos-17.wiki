@@ -1,4 +1,4 @@
-FECHA: 11/10/2017
-TEMA: DIAGRAMAS DE CLASE EN DIA
+FECHA: 25-10-2017
+TEMA: Constructores en Java
 DESARROLLO:
-# Constructores en Java
+# CONSTRUCTORES:
